@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T23:06:00+07:00
+date: 2026-12-28
 title: "Angular Security"
 group: 3D
 sorts: 31
