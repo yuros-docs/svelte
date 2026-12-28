@@ -19,7 +19,7 @@ description: "Kumpulan latihan interaktif Angular untuk menguji pemahaman dasar 
 * **Fitur Petunjuk (*Hint*) & Jawaban**: Kalau lagi mentok, tersedia bantuan atau kunci jawaban buat dipelajari.
 * **Topik Berjenjang**: Soal mencakup materi dari dasar seperti *interpolation*, *property binding*, *event binding*, hingga *directive*.
 
-## Example
+## Example (contoh latihan yang ada di webnya tapi tidak bisa ditampilkan di sini)
 
 ### Latihan menampilkan teks dengan interpolasi
 
