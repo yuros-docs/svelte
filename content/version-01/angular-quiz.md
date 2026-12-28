@@ -10,13 +10,13 @@ description: "Kuis pilihan ganda interaktif untuk menguji pemahaman dasar seputa
 
 ## General
 
-**Angular Quiz** di W3Schools adalah kuis pilihan ganda singkat buat mengecek seberapa paham kamu tentang materi Angular yang sudah dipelajari. Kuis ini tidak dibatasi waktu, jadi kamu bisa mengerjakannya dengan santai sambil mengingat kembali konsep-konsep penting di Angular.
+**Angular Quiz** di W3Schools adalah kuis pilihan ganda singkat buat mengecek seberapa paham tentang materi Angular yang sudah dipelajari. Kuis ini tidak dibatasi waktu, jadi bisa dikerjain dengan santai sambil mengingat kembali konsep-konsep penting di Angular.
 
 ## Attribute
 
 * **Format Pilihan Ganda**: Terdiri dari beberapa pertanyaan konseptual seputar Angular.
 * **Tanpa Batas Waktu**: Bisa dikerjakan tanpa tekanan waktu.
-* **Penilaian Instan**: Setelah selesai, kamu langsung mendapatkan skor akhir beserta jumlah jawaban yang benar.
+* **Penilaian Instan**: Setelah selesai, bisa langsung mendapatkan skor akhir beserta jumlah jawaban yang benar.
 * **Bisa Diulang**: Kamu bebas mengulang kuis kapan saja untuk memperbaiki skor.
 
 ## Example
@@ -25,7 +25,7 @@ Tidak ada contoh kode program pada halaman **Angular Quiz** karena seluruh isiny
 
 ## Security and Privacy
 
-Kuis ini dikerjakan langsung di browser dan tidak meminta data pribadi atau akses ke komputer lokal. Pendaftaran akun bersifat opsional dan hanya dipakai kalau kamu ingin menyimpan riwayat skor belajarmu.
+Kuis ini dikerjakan langsung di browser dan tidak meminta data pribadi atau akses ke komputer lokal. Pendaftaran akun bersifat opsional dan hanya dipakai kalau ingin menyimpan riwayat skor belajarmu.
 
 ## Technical Summary
 
