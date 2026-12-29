@@ -4,7 +4,7 @@ title: "Angular Home"
 group: "Angular"
 sorts: 1
 terms: "programing"
-owner: [Nama Kamu]
+owner: Rosalina
 description: "Pengenalan dasar dan prasyarat materi Angular modern"
 ---
 
